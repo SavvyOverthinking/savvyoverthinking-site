@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Savvy Overthinking — Strategy. AI. The patterns everyone's too busy to name.</title>
+  <meta name="description" content="Strategy. AI. The patterns everyone's too busy to name.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Savvy Overthinking">
+  <meta property="og:description" content="Strategy. AI. The patterns everyone's too busy to name.">
+  <meta property="og:image" content="/Assets/Savvy logo square.png">
+  <meta property="og:url" content="https://savvyoverthinking.com">
+  <meta name="twitter:card" content="summary">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="Assets/Savvy logo square.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;700&family=Barlow:wght@400;500&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <!-- Navigation -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#top" class="nav-logo" aria-label="Savvy Overthinking home">
+        <img src="Assets/Savvy logo square.png" alt="Savvy Overthinking" width="40" height="40">
+      </a>
+      <div class="nav-links">
+        <a href="#analysis" class="nav-link" data-stream="analysis">ANALYSIS</a>
+        <a href="#observation" class="nav-link" data-stream="observation">OBSERVATION</a>
+        <button class="nav-link nav-link--about" id="about-btn" aria-haspopup="dialog">ABOUT</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero" role="banner">
+    <div class="hero-geo" aria-hidden="true"></div>
+    <div class="hero-content">
+      <img
+        src="Assets/title only.png"
+        alt="Savvy Overthinking"
+        class="hero-logo"
+        width="500"
+      >
+      <p class="hero-tagline">Strategy. AI. The patterns everyone's too busy to name.</p>
+    </div>
+  </header>
+
+  <!-- Notices Bar -->
+  <div class="notices-bar" id="notices-bar" aria-live="polite" hidden>
+    <div class="notices-inner">
+      <span class="notice-text" id="notice-text"></span>
+      <a class="notice-link" id="notice-link" href="#" target="_blank" rel="noopener"></a>
+    </div>
+  </div>
+
+  <!-- Content Columns -->
+  <main class="content-area" role="main">
+    <!-- Analysis Column -->
+    <section class="column column--analysis" id="analysis" aria-label="SAVVY AI / ANALYSIS">
+      <div class="column-header column-header--analysis">
+        <span class="column-header__label">SAVVY AI / ANALYSIS</span>
+      </div>
+      <div class="cards-list" id="analysis-cards" aria-label="Analysis articles">
+        <!-- Skeleton cards inserted by JS -->
+      </div>
+    </section>
+
+    <div class="column-rule" aria-hidden="true"></div>
+
+    <!-- Observation Column -->
+    <section class="column column--observation" id="observation" aria-label="OVERTHINKING BUSINESS / OBSERVATION">
+      <div class="column-header column-header--observation">
+        <span class="column-header__label">OVERTHINKING BUSINESS / OBSERVATION</span>
+      </div>
+      <div class="cards-list" id="observation-cards" aria-label="Observation articles">
+        <!-- Skeleton cards inserted by JS -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <img src="Assets/Savvy logo square.png" alt="Savvy Overthinking" width="48" height="48">
+        <span class="footer-logo-text">SAVVY OVERTHINKING</span>
+      </div>
+      <nav class="footer-links" aria-label="Subscribe and follow links">
+        <a href="https://savvyoverthinking.substack.com" class="footer-link" target="_blank" rel="noopener">Subscribe on Substack</a>
+        <span class="footer-sep" aria-hidden="true">&bull;</span>
+        <a href="https://medium.com/@savvyoverthinking" class="footer-link" target="_blank" rel="noopener">Read on Medium</a>
+        <span class="footer-sep" aria-hidden="true">&bull;</span>
+        <a href="https://twitter.com/savvyoverthinking" class="footer-link" target="_blank" rel="noopener">Follow on X @savvyoverthinking</a>
+      </nav>
+      <p class="footer-copy">&copy; <span id="footer-year"></span> Savvy Overthinking. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- About Modal -->
+  <dialog class="about-modal" id="about-modal" aria-label="About Savvy Overthinking">
+    <div class="about-modal__inner">
+      <button class="about-modal__close" id="about-close" aria-label="Close">&times;</button>
+      <h2 class="about-modal__heading">Savvy Overthinking</h2>
+      <p class="about-modal__body">
+        Savvy Overthinking is two publications from the same writer — one tracking the human patterns underneath AI developments, one tracking the human patterns underneath business dysfunction. The byline is intentionally light. The arguments aren't.
+      </p>
+      <p class="about-modal__body">
+        SAVVY AI / ANALYSIS publishes on Substack. OVERTHINKING BUSINESS / OBSERVATION publishes on Medium.
+      </p>
+      <nav class="about-modal__links" aria-label="Publication links">
+        <a href="https://savvyoverthinking.substack.com" class="about-modal__link" target="_blank" rel="noopener">Read Analysis on Substack &rarr;</a>
+        <a href="https://medium.com/@savvyoverthinking" class="about-modal__link" target="_blank" rel="noopener">Read Observation on Medium &rarr;</a>
+      </nav>
+    </div>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
